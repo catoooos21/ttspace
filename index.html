@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TT Space | Register</title>
+<meta name="description" content="Register for TT Space, a creative evening at Marina Mall Beach Side.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fdf7f0">
+<meta property="og:title" content="TT Space | Register">
+<meta property="og:description" content="Paint a canvas, decorate a figure, pick your merch. Marina Mall, Beach Side.">
+<meta property="og:image" content="https://catoooos21.github.io/ttspace/hero.jpg">
+<link rel="icon" href="logo.png">
+<style>
+@font-face{font-family:Poppins;src:url(poppins-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url(poppins-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url(poppins-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--cream:#fdf7f0;--navy:#0a1d4a;--ink2:#4c5877;--orange:#ff6a00;--deep:#b84700;--line:#e4d8c9;--tint:#fff0e2;--err:#b3261e;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+img{height:auto}
+[hidden]{display:none!important}
+body{background:var(--cream);color:var(--navy);font:400 16px/1.5 Poppins,"Segoe UI",Tahoma,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:640px;margin:0 auto;padding:24px 20px 56px}
+header{display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:center}
+header img{width:96px;display:block}
+h1{font-size:clamp(2.1rem,10vw,3rem);line-height:1.05;letter-spacing:-.02em}
+h1 span{color:var(--orange)}
+header p{margin-top:6px;color:var(--ink2)}
+.hero{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:14px;margin:22px 0 14px}
+.where{font-weight:500}
+fieldset{border:0;padding:0;margin-top:36px;min-width:0}
+legend,.lab{font-weight:700;font-size:1.2rem;padding:0;line-height:1.3}
+legend{padding-bottom:12px}
+.hint{color:var(--ink2);font-size:.92rem;margin:-6px 0 12px}
+label.f{display:block;margin-top:16px;font-weight:500}
+label.f small{font-weight:400;color:var(--ink2);font-size:.88rem}
+input[type=text],input[type=tel],textarea{width:100%;margin-top:6px;font:inherit;color:inherit;background:#fff;border:1.5px solid #b9ae9f;border-radius:10px;padding:12px 14px;min-height:50px}
+textarea{min-height:88px;resize:vertical}
+:is(input,textarea,button):focus-visible,.pick:has(:focus-visible){outline:3px solid var(--orange);outline-offset:2px}
+.bad{border-color:var(--err)!important}
+.err{color:var(--err);font-size:.92rem;font-weight:500;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pick{position:relative;display:block;border:2px solid var(--line);background:#fff;border-radius:12px;overflow:hidden;cursor:pointer;font-weight:500}
+.pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.pick span{display:flex;align-items:center;gap:10px;padding:13px 14px;line-height:1.3}
+.pick span::before{content:"";flex:none;width:20px;height:20px;border:2px solid #8a8272;border-radius:50%;background:#fff}
+.pick.box span::before{border-radius:5px}
+.pick:has(:checked){border-color:var(--orange);background:var(--tint)}
+.pick:has(:checked) span::before{background:var(--orange);border-color:var(--orange);box-shadow:inset 0 0 0 3.5px #fff}
+.pick img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.item{display:grid;grid-template-columns:132px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.item:first-child{margin-top:18px}
+.shot{border:0;padding:0;background:#fff;border-radius:10px;overflow:hidden;cursor:pointer;font:inherit;color:var(--ink2);align-self:start}
+.shot img{width:100%;aspect-ratio:1;display:block}
+.shot span{display:block;font-size:.8rem;padding:4px 0 7px}
+.item h3{font-size:1.02rem;line-height:1.3}
+.item p{font-size:.9rem;color:var(--ink2);margin:2px 0 10px}
+.sizes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:300px}
+.sizes button{min-width:0!important;padding:0!important}
+.pick:not(.box) span{height:100%}
+.sizes button,.qty button{font:inherit;font-weight:500;color:inherit;min-width:44px;height:44px;padding:0 8px;border:1.5px solid #b9ae9f;border-radius:10px;background:#fff;cursor:pointer}
+.sizes button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.qty{display:flex;align-items:center;gap:10px;margin-top:10px;font-weight:500}
+.qty b{min-width:44px}
+.qty output{min-width:18px;text-align:center;font-variant-numeric:tabular-nums}
+.go{width:100%;margin-top:32px;min-height:56px;border:0;border-radius:12px;background:var(--navy);color:#fff;font:700 1.08rem Poppins,"Segoe UI",sans-serif;cursor:pointer}
+.go:hover{background:#142c66}.go:disabled{opacity:.6;cursor:wait}
+.foot{color:var(--ink2);font-size:.88rem;margin-top:12px}
+#done{padding-top:36px}
+#done img{width:130px}
+#done h2{font-size:2rem;line-height:1.15;margin:22px 0 10px;overflow-wrap:anywhere}
+#sum{margin:22px 0 0;border-top:1px solid var(--line)}
+#sum div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+#sum dt{color:var(--ink2)}#sum dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+@media(max-width:360px){.item{grid-template-columns:100px 1fr}.two{gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<div id="page">
+<header>
+<img src="logo.png" width="374" height="423" alt="TT Space, Art Space">
+<div><h1><span>TT</span>Space</h1><p>Create, express and welcome 2027 with us.</p></div>
+</header>
+<img class="hero" src="hero.jpg" width="1229" height="692" alt="A long low table under string lights, set with paints, brushes and white figures">
+<p class="where">Kashta, Marina Mall, Beach Side</p>
+
+<form id="form" novalidate>
+<fieldset id="who"><legend>Who is coming?</legend>
+<div class="two">
+<label class="pick"><input type="radio" name="as" value="Parent / adult"><span>Parent or adult</span></label>
+<label class="pick"><input type="radio" name="as" value="Kid"><span>Kid</span></label>
+</div>
+<label class="f"><span id="nameLab">Full name</span><input type="text" id="name" autocomplete="name" maxlength="80"></label>
+<div id="kid" hidden>
+<label class="f">Kid's age<input type="text" id="age" inputmode="numeric" maxlength="2"></label>
+<label class="f">Parent or guardian's name<input type="text" id="parent" maxlength="80"></label>
+</div>
+<label class="f"><span id="telLab">Mobile number</span><input type="tel" id="tel" autocomplete="tel" maxlength="20"></label>
+</fieldset>
+
+<fieldset id="act"><legend>What would you like to do?</legend>
+<p class="hint">Pick one or both.</p>
+<div class="two">
+<label class="pick box"><img src="canvas.jpg" alt="Canvases on small easels with paint and brushes"><input type="checkbox" name="act" value="Normal drawing (canvas)"><span>Drawing on canvas</span></label>
+<label class="pick box"><img src="figure.jpg" alt="White figures with glitter and paints"><input type="checkbox" name="act" value="Figure"><span>Painting a figure</span></label>
+</div></fieldset>
+
+<fieldset id="mer"><legend>Would you like to order merch?</legend>
+<div class="two">
+<label class="pick"><input type="radio" name="merch" value="Yes"><span>Yes, show me</span></label>
+<label class="pick"><input type="radio" name="merch" value="No"><span>No, thanks</span></label>
+</div>
+<div id="items" hidden></div>
+</fieldset>
+
+<fieldset><label class="f" style="margin:0"><span class="lab">Anything we should know?</span> <small>Optional</small><textarea id="notes" maxlength="400"></textarea></label></fieldset>
+
+<p class="err" id="fail" role="alert" hidden></p>
+<button class="go" id="go">Register</button>
+<p class="foot">No payment is taken here. Your details go to the TT Space team.</p>
+</form>
+</div>
+
+<div id="done" hidden>
+<img src="logo.png" width="374" height="423" alt="TT Space, Art Space">
+<h2 id="hi" tabindex="-1"></h2><p>See you at Kashta, Marina Mall, Beach Side.</p>
+<dl id="sum"></dl>
+<button class="go" id="again" type="button">Register another person</button>
+</div>
+</main>
+<script>
+const URL_="https://docs.google.com/forms/d/e/1FAIpQLSeGe1HkAC51wRX6lpkO0yUuBU29-RYLf9bnd2yy3FAECDkzrw/formResponse";
+const SIZES=["S","M","L","XL","XXL"];
+const ITEMS=[["leave","I Want To Leave hoodie","Black, UFO print on the back","back"],["baddie","Baddie hoodie","Grey, badge on the chest","front"],["cat","Screaming Cat hoodie","Black, cat print on the front","front"],["fih","Fih Calling T-shirt","Black, print on the front","front"]];
+const $=i=>document.getElementById(i),val=n=>[...document.querySelectorAll(`[name=${n}]:checked`)].map(e=>e.value);
+const cart={};
+ITEMS.forEach(([id,name,desc,first])=>{
+  let side=first;const el=document.createElement("div");el.className="item";
+  el.innerHTML=`<button type="button" class="shot"><img src="${id}-${first}.jpg" width="640" height="640" alt="${name}, ${first}"><span></span></button><div><h3>${name}</h3><p>${desc}</p><div class="sizes">${SIZES.map(s=>`<button type="button" data-s="${s}" aria-pressed="false" aria-label="${name}, size ${s}">${s}</button>`).join("")}</div><div class="lines"></div></div>`;
+  const shot=el.querySelector(".shot"),cap=()=>shot.lastChild.textContent=side=="front"?"See the back":"See the front";cap();
+  shot.onclick=()=>{side=side=="front"?"back":"front";const i=shot.firstChild;i.src=`${id}-${side}.jpg`;i.alt=`${name}, ${side}`;cap()};
+  const lines=el.querySelector(".lines");cart[id]={};
+  const draw=()=>{lines.textContent="";el.querySelectorAll("[data-s]").forEach(b=>{const on=!!cart[id][b.dataset.s];b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+    SIZES.filter(s=>cart[id][s]).forEach(s=>{const r=document.createElement("div");r.className="qty";r.innerHTML=`<b>${s}</b><button type="button" aria-label="One less, size ${s}">\u2212</button><output>${cart[id][s]}</output><button type="button" aria-label="One more, size ${s}">+</button>`;
+      const[a,b]=r.querySelectorAll("button");a.onclick=()=>{cart[id][s]--;draw()};b.onclick=()=>{cart[id][s]=Math.min(20,cart[id][s]+1);draw()};lines.append(r)})};
+  el.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{const s=b.dataset.s;cart[id][s]=cart[id][s]?0:1;draw();clear($("mer"))});
+  el.reset=()=>{cart[id]={};draw()};$("items").append(el)});
+const order=()=>ITEMS.flatMap(([id,n])=>SIZES.filter(s=>cart[id][s]).map(s=>`${cart[id][s]} x ${n} (${s})`)).join("; ");
+
+function clear(f){f.querySelectorAll(".err:not(#fail)").forEach(e=>e.remove());f.querySelectorAll(".bad").forEach(e=>{e.classList.remove("bad");e.removeAttribute("aria-invalid")})}
+function err(at,msg,inp){const p=document.createElement("p");p.className="err";p.textContent=msg;if(inp){inp.classList.add("bad");inp.setAttribute("aria-invalid","true");inp.after(p)}else at.append(p);return inp||at.querySelector("input")}
+function mode(){const k=val("as")[0]=="Kid";$("kid").hidden=!k;$("nameLab").textContent=k?"Kid's full name":"Full name";$("telLab").textContent=k?"Parent's mobile number":"Mobile number";$("name").autocomplete=k?"off":"name"}
+$("form").addEventListener("change",e=>{const f=e.target.closest("fieldset");if(f)clear(f);if(e.target.name=="as")mode();if(e.target.name=="merch")$("items").hidden=e.target.value!="Yes"});
+
+const digits=s=>s.replace(/[\u0660-\u0669]/g,d=>d.charCodeAt(0)-0x660).replace(/[\u06f0-\u06f9]/g,d=>d.charCodeAt(0)-0x6f0);
+$("form").onsubmit=async e=>{e.preventDefault();clear($("form"));$("fail").hidden=true;
+  const as=val("as")[0],kid=as=="Kid",act=val("act"),m=val("merch")[0],bad=[];
+  const name=$("name").value.trim(),tel=digits($("tel").value).replace(/[^\d+]/g,""),age=digits($("age").value).trim(),par=$("parent").value.trim(),ord=m=="Yes"?order():"";
+  if(!as){const b=err($("who"),"Choose parent or kid.");$("who").querySelector(".two").after($("who").lastChild);bad.push(b)};
+  if(name.length<3)bad.push(err(0,"Enter the full name.",$("name")));
+  if(kid&&!(+age>0&&+age<18))bad.push(err(0,"Enter an age from 1 to 17.",$("age")));
+  if(kid&&par.length<3)bad.push(err(0,"Enter the parent or guardian's name.",$("parent")));
+  if(tel.replace(/\D/g,"").length<8)bad.push(err(0,"Enter a mobile number with at least 8 digits.",$("tel")));
+  if(!act.length)bad.push(err($("act"),"Pick at least one activity."));
+  if(!m)bad.push(err($("mer"),"Choose yes or no."));
+  if(m=="Yes"&&!ord)bad.push(err($("mer"),"Tap a size to add an item, or choose No, thanks."));
+  if(bad.length){bad[0].focus({preventScroll:true});bad[0].scrollIntoView({block:"center"});return}
+  const data={941162384:name,1509424675:tel,120388490:as,827481287:kid?par:"",1011189737:kid?age:"",1958773347:act.join(", "),1220305798:m,45453758:ord,1249694467:$("notes").value.trim().replace(/\s+/g," ")};
+  const body=new URLSearchParams();for(const k in data)if(data[k])body.set("entry."+k,data[k]);
+  const go=$("go");go.disabled=true;go.textContent="Sending";
+  try{await fetch(URL_,{method:"POST",mode:"no-cors",body});
+    $("hi").textContent=`You're registered, ${name.split(/\s+/)[0]}.`;$("sum").textContent="";
+    [["Name",name],["Activity",act.map(a=>a=="Figure"?"Painting a figure":"Drawing on canvas").join(", ")],["Merch",ord||"None"]].forEach(([a,b])=>{const d=document.createElement("div"),t=document.createElement("dt"),v=document.createElement("dd");t.textContent=a;v.textContent=b;d.append(t,v);$("sum").append(d)});
+    $("page").hidden=true;$("done").hidden=false;scrollTo(0,0);$("hi").focus({preventScroll:true})
+  }catch(_){$("fail").textContent="That didn't send. Check your internet and tap Register again.";$("fail").hidden=false}
+  go.disabled=false;go.textContent="Register"};
+$("again").onclick=()=>{const t=$("tel").value,p=$("parent").value;$("form").reset();$("tel").value=t;$("parent").value=p;document.querySelectorAll(".item").forEach(i=>i.reset());$("items").hidden=true;mode();$("done").hidden=true;$("page").hidden=false;$("who").scrollIntoView();document.querySelector("[name=as]").focus({preventScroll:true})};
+</script>
+</body>
+</html>
